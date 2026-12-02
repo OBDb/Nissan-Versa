@@ -4,5 +4,8 @@ test_cases:
     O2S12: 0.34
   response: 7E804411544FF
 - expected_values:
+    O2S12: 0.71
+  response: 7E80441158EFF
+- expected_values:
     O2S12: 0.75
   response: 7E804411596FF

@@ -7,6 +7,12 @@ test_cases:
     MIL_TIME: 3
   response: 7E804414D0003
 - expected_values:
+    MIL_TIME: 384
+  response: 7E804414D0180
+- expected_values:
+    MIL_TIME: 385
+  response: 7E804414D0181
+- expected_values:
     MIL_TIME: 2363
   response: 7E804414D093B
 - expected_values:

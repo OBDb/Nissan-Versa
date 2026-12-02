@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     CLR_TIME: 21235
   response: 7E804414E52F3
+- expected_values:
+    CLR_TIME: 23311
+  response: 7E804414E5B0F
+- expected_values:
+    CLR_TIME: 23312
+  response: 7E804414E5B10

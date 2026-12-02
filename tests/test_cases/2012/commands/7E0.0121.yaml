@@ -4,6 +4,9 @@ test_cases:
     MIL_DIST: 0
   response: '7E80441210000'
 - expected_values:
+    MIL_DIST: 585
+  response: '7E80441210249'
+- expected_values:
     MIL_DIST: 2012
   response: 7E804412107DC
 - expected_values:
