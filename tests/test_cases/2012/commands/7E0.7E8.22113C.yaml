@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22113C
+test_cases:
+- expected_values:
+    VERSA_IGN_ADVANCE: 4
+  response: 7E80462113C6C
