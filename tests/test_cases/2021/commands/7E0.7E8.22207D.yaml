@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22207D
+test_cases:
+- expected_values:
+    VERSA_DUR_SUSPEND_BUTTON: 0
+  response: 7E80562207D0000

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22200F
+test_cases:
+- expected_values:
+    VERSA_BRAKING_DETECTED: 1
+  response: 7E80462200F01

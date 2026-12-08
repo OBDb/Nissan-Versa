@@ -1,0 +1,5 @@
+command_id: 740.760.221209
+test_cases:
+- expected_values:
+    VERSA_BRAKE_MC_P: 0
+  response: '760056212090000'

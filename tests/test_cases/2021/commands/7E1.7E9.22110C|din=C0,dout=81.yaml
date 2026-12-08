@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22110C|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_ATF_T: -39
+  response: 7E90462110C01

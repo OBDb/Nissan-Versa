@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221138
+test_cases:
+- expected_values:
+    VERSA_CAM_VLV_DUTY: 94.92188
+  response: 7E804621138F3

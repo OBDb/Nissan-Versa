@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221213|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_ENG_TQ_TX: 4.5
+  response: 7E905621213002D
+- expected_values:
+    VERSA_TCM_ENG_TQ_TX: 5
+  response: '7E9056212130032'

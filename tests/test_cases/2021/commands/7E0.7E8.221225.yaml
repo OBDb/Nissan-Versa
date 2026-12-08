@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221225
+test_cases:
+- expected_values:
+    VERSA_UP_OXYGEN_SENS_V: 2.16
+  response: 7E80562122501B0
+- expected_values:
+    VERSA_UP_OXYGEN_SENS_V: 2.185
+  response: 7E80562122501B5
+- expected_values:
+    VERSA_UP_OXYGEN_SENS_V: 2.195
+  response: 7E80562122501B7
+- expected_values:
+    VERSA_UP_OXYGEN_SENS_V: 2.2
+  response: 7E80562122501B8
+- expected_values:
+    VERSA_UP_OXYGEN_SENS_V: 2.205
+  response: 7E80562122501B9

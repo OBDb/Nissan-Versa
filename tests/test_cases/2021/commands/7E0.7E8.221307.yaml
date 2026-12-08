@@ -1,0 +1,6 @@
+command_id: 7E0.7E8.221307
+test_cases:
+- expected_values:
+    VERSA_AC_COMP: 1
+    VERSA_IDLE_CTRL_MODE: 1
+  response: '7E8056213074642'

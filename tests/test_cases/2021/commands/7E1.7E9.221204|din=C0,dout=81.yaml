@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221204|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_RPM: 0
+  response: '7E9056212040000'

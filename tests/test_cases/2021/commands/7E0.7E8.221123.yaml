@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221123
+test_cases:
+- expected_values:
+    VERSA_F_RAT_ADJ: -13
+  response: '7E80462112357'
+- expected_values:
+    VERSA_F_RAT_ADJ: -12
+  response: '7E80462112358'
+- expected_values:
+    VERSA_F_RAT_ADJ: -10
+  response: 7E8046211235A
+- expected_values:
+    VERSA_F_RAT_ADJ: -2
+  response: '7E80462112362'
+- expected_values:
+    VERSA_F_RAT_ADJ: 0
+  response: '7E80462112364'
+- expected_values:
+    VERSA_F_RAT_ADJ: 4
+  response: '7E80462112368'

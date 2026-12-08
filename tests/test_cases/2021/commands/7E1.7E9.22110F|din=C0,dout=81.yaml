@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22110F|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_PRI_P_TGT: 175
+  response: 7E90462110F07
+- expected_values:
+    VERSA_TCM_PRI_P_TGT: 200
+  response: 7E90462110F08

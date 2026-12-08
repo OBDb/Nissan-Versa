@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221110
+test_cases:
+- expected_values:
+    VERSA_EVAP_PURGE_DUTY: 0
+  response: '7E80462111000'
+- expected_values:
+    VERSA_EVAP_PURGE_DUTY: 0.5
+  response: '7E80462111001'
+- expected_values:
+    VERSA_EVAP_PURGE_DUTY: 2.5
+  response: '7E80462111005'
+- expected_values:
+    VERSA_EVAP_PURGE_DUTY: 3
+  response: '7E80462111006'
+- expected_values:
+    VERSA_EVAP_PURGE_DUTY: 3.5
+  response: '7E80462111007'
+- expected_values:
+    VERSA_EVAP_PURGE_DUTY: 4.5
+  response: '7E80462111009'

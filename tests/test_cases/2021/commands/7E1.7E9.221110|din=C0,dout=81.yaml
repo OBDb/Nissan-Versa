@@ -1,0 +1,14 @@
+command_id: 7E1.7E9.221110|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_SEL_P_TGT: 325
+  response: 7E9046211100D
+- expected_values:
+    VERSA_TCM_SEL_P_TGT: 350
+  response: 7E9046211100E
+- expected_values:
+    VERSA_TCM_SEL_P_TGT: 400
+  response: '7E90462111010'
+- expected_values:
+    VERSA_TCM_SEL_P_TGT: 425
+  response: '7E90462111011'

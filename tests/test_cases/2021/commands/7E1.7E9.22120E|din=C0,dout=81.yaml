@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.22120E|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_SEC_RPM_2: 38321
+  response: 7E90562120E95B1
+- expected_values:
+    VERSA_TCM_SEC_RPM_2: 38325
+  response: 7E90562120E95B5
+- expected_values:
+    VERSA_TCM_SEC_RPM_2: 38336
+  response: 7E90562120E95C0
+- expected_values:
+    VERSA_TCM_SEC_RPM_2: 38354
+  response: 7E90562120E95D2
+- expected_values:
+    VERSA_TCM_SEC_RPM_2: 38363
+  response: 7E90562120E95DB
+- expected_values:
+    VERSA_TCM_SEC_RPM_2: 38398
+  response: 7E90562120E95FE
