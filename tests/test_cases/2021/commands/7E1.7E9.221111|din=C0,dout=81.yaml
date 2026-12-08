@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221111|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_SEC_P_TGT: 0
+  response: '7E90462111100'

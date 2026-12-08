@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22110D|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_LUBE_P: -500
+  response: 7E90462110DCE

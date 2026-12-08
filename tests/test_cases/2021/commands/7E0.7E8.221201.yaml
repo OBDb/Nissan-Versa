@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221201
+test_cases:
+- expected_values:
+    VERSA_CURRENT_RPM: 850
+  response: '7E8056212010044'
+- expected_values:
+    VERSA_CURRENT_RPM: 900
+  response: '7E8056212010048'
+- expected_values:
+    VERSA_CURRENT_RPM: 912.5
+  response: '7E8056212010049'
+- expected_values:
+    VERSA_CURRENT_RPM: 925
+  response: 7E805621201004A
+- expected_values:
+    VERSA_CURRENT_RPM: 1187.5
+  response: 7E805621201005F

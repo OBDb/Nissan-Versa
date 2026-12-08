@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22121B|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_PRI_SOL_C: 0.003
+  response: 7E90562121B0397
+- expected_values:
+    VERSA_TCM_PRI_SOL_C: 0.003
+  response: 7E90562121B039B

@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.2103|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TRANS_ATF: 90208
+  response: '7E906610300016060'
+- expected_values:
+    VERSA_TRANS_ATF: 90209
+  response: '7E906610300016061'
+- expected_values:
+    VERSA_TRANS_ATF: 90210
+  response: '7E906610300016062'

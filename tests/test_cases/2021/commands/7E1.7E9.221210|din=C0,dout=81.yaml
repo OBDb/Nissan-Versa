@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221210|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_PULLEY_RAT: 0
+  response: '7E9056212100000'

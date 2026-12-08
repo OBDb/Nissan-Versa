@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.221207|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_ATF_T_V: 2.51711
+  response: '7E9056212070203'
+- expected_values:
+    VERSA_TCM_ATF_T_V: 2.52199
+  response: '7E9056212070204'
+- expected_values:
+    VERSA_TCM_ATF_T_V: 2.52688
+  response: '7E9056212070205'

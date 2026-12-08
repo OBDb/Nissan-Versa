@@ -1,0 +1,5 @@
+command_id: 740.760.221115
+test_cases:
+- expected_values:
+    VERSA_APP: 0
+  response: '7600462111500'

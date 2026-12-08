@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221135
+test_cases:
+- expected_values:
+    VERSA_CAM_ADV_ANG: 43
+  response: 7E804621135D6
+- expected_values:
+    VERSA_CAM_ADV_ANG: 44
+  response: 7E804621135D8
+- expected_values:
+    VERSA_CAM_ADV_ANG: 44.5
+  response: 7E804621135D9
+- expected_values:
+    VERSA_CAM_ADV_ANG: 46
+  response: 7E804621135DC
+- expected_values:
+    VERSA_CAM_ADV_ANG: 47.5
+  response: 7E804621135DF

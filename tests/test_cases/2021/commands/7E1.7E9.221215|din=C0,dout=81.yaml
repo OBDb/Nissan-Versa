@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221215|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_PRI_TQ: 25.6
+  response: '7E9056212150100'

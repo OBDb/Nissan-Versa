@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221114|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_REQ_RPM: 2500
+  response: '7E90462111432'
+- expected_values:
+    VERSA_TCM_REQ_RPM: null
+  response: 7E904621114FE

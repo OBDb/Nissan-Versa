@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.222079
+test_cases:
+- expected_values:
+    VERSA_CRUISE_CTRL: 0
+    VERSA_ENGAGE_REVERSE_GEAR: 0
+    VERSA_PARKING_BRAKE: 0
+    VERSA_STARTER_BUTTON: 0
+    VERSA_TRACTION_CTRL_ANTI: 0
+  response: '7E80462207900'

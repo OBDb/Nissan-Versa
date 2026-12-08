@@ -1,0 +1,8 @@
+command_id: 740.760.221208|fc=1
+test_cases:
+- expected_values:
+    VERSA_ABS_STEER_ANG: -0.9
+  response: 76005621208FFF7
+- expected_values:
+    VERSA_ABS_STEER_ANG: -0.8
+  response: 76005621208FFF8

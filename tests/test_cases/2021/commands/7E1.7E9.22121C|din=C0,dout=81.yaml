@@ -1,0 +1,17 @@
+command_id: 7E1.7E9.22121C|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_TCM_SEC_SOL_C: 0.003
+  response: 7E90562121C0375
+- expected_values:
+    VERSA_TCM_SEC_SOL_C: 0.003
+  response: 7E90562121C0379
+- expected_values:
+    VERSA_TCM_SEC_SOL_C: 0.003
+  response: 7E90562121C037D
+- expected_values:
+    VERSA_TCM_SEC_SOL_C: 0.003
+  response: 7E90562121C037F
+- expected_values:
+    VERSA_TCM_SEC_SOL_C: 0.003
+  response: 7E90562121C0381
