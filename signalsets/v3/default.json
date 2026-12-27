@@ -78,11 +78,11 @@
     {"id": "VERSA_EFP_LEARNING",       "path": "Engine",  "fmt": {"bix": 184, "len": 16, "max": 0.5,   "min": -0.5,                   "div": 65535, "add": -0.5, "unit": "percent"        }, "name": "Electric fuel pump learning value"},
     {"id": "VERSA_BUTANE_PERCENTAGE",  "path": "Engine",  "fmt": {"bix": 200, "len": 8,  "max": 99.61,              "mul": 7813,      "div": 20000,              "unit": "percent"        }, "name": "Butane percentage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1101"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1101"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_ECT_1101", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1102"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1102"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_7E0_1102_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine read 1102, raw"}
   ]},
@@ -90,7 +90,7 @@
   "signals": [
     {"id": "VERSA_VPWR_ECM", "path": "Battery", "fmt": { "len": 8, "max": 20.4, "mul": 0.08, "unit": "volts" }, "name": "Battery voltage, engine module"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1106"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1106"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_IAT_1106", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Intake air temperature"}
   ]},
@@ -106,19 +106,19 @@
   "signals": [
     {"id": "VERSA_FUEL_T_7E0", "path": "Fuel", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "1114"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1114"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_FLI_1114", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Fuel level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "1115"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1115"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_EVAP_P_SNS_V", "path": "Fuel", "fmt": { "len": 8, "max": 5.1, "div": 50, "unit": "volts" }, "name": "EVAP system pressure sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1117"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1117"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_LOAD_1117", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Calculated load"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "111A"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "111A"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_DOWNSTREAM_OXYGEN_SNS_V", "path": "Battery", "fmt": { "len": 8, "max": 2.55, "div": 100, "unit": "volts" }, "name": "Downstream oxygen sensor voltage"}
   ]},
@@ -134,7 +134,7 @@
   "signals": [
     {"id": "VERSA_AF_ADJ_B2", "path": "Fuel", "fmt": { "len": 8, "max": 155, "min": -100, "add": -100, "unit": "percent" }, "name": "Air/fuel ratio adjustment, bank 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1125"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1125"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_LTFT_B1_1125", "path": "Fuel", "fmt": { "len": 8, "max": 155, "min": -100, "add": -100, "unit": "percent" }, "name": "Long term fuel trim, bank 1"}
   ]},
@@ -142,11 +142,11 @@
   "signals": [
     {"id": "VERSA_MANIFOLD_P_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5.1, "div": 50, "unit": "volts" }, "name": "Manifold pressure sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "112D"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "112D"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_7E0_112D_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine read 112D, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "112E"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "112E"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_7E0_112E_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine read 112E, raw"}
   ]},
@@ -170,19 +170,19 @@
   "signals": [
     {"id": "VERSA_IGN_ADVANCE", "path": "Engine", "fmt": { "len": 8, "max": 112, "min": -143, "mul": -1, "add": 112, "unit": "scalar" }, "name": "Ignition advance"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "1146"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1146"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "VERSA_7E0_1146_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine read 1146, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "1147"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1147"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_STFT_B1_LOW", "path": "Fuel", "fmt": { "len": 8, "max": 155, "min": -100, "add": -100, "unit": "percent" }, "name": "Short term fuel trim, bank 1, low"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "1148"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1148"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_STFT_B1_HIGH", "path": "Fuel", "fmt": { "len": 8, "max": 155, "min": -100, "add": -100, "unit": "percent" }, "name": "Short term fuel trim, bank 1, high"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "114E"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "114E"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "VERSA_AF_ALPHA_B1", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Air-fuel alpha, bank 1"}
   ]},
@@ -202,7 +202,7 @@
   "signals": [
     {"id": "VERSA_CURRENT_RPM", "path": "Movement", "fmt": { "len": 16, "max": 819187, "mul": 25, "div": 2, "unit": "rpm" }, "name": "Current engine speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1203"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1203"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_MIL_DIST", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance traveled with the MIL on"}
   ]},
@@ -222,19 +222,19 @@
   "signals": [
     {"id": "VERSA_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow", "suggestedMetric": "massAirFlow"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "120D"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "120D"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_PEDAL_POTENTIOMETER_TRACK_1_V", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "volts" }, "name": "Pedal potentiometer track 1 voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "120E"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "120E"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_PEDAL_POTENTIOMETER_TRACK_2_V", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "volts" }, "name": "Pedal potentiometer track 2 voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "120F"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "120F"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_VOLTAGE_MEASURED_THROTTLE_TRACK_1", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "volts" }, "name": "Voltage measured throttle track 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1210"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1210"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_VOLTAGE_MEASURED_THROTTLE_TRACK_2", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "volts" }, "name": "Voltage measured throttle track 2"}
   ]},
@@ -246,7 +246,7 @@
   "signals": [
     {"id": "VERSA_UP_OXYGEN_SENS_V", "path": "Battery", "fmt": { "len": 16, "max": 327, "div": 200, "unit": "volts" }, "name": "Upstream oxygen sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "122A"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "122A"}, "freq": 5, "dbgfilter": { "to": 2011, "from": 2013 },
   "signals": [
     {"id": "VERSA_CRUISE_SET_VSS", "path": "Movement", "fmt": { "len": 16, "max": 3686.34375, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Cruise control set speed"}
   ]},
@@ -258,7 +258,7 @@
   "signals": [
     {"id": "VERSA_VVT_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 1262, "min": -273, "mul": 3, "div": 128, "add": -273, "unit": "celsius" }, "name": "Variable valve timing oil temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1302"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1302"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_LOAD_SIG",             "path": "Engine", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon" }, "name": "Load signal"},
     {"id": "VERSA_AIR_CONDITIONING_SIG", "path": "Engine", "fmt": {"bix": 3, "len": 1, "max": 1, "unit": "offon" }, "name": "Air conditioning signal"},
@@ -267,7 +267,7 @@
     {"id": "VERSA_STARTING",             "path": "Engine", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "offon" }, "name": "Starting"},
     {"id": "VERSA_MOTORIZED_THROTTLE",   "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Motorized throttle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1304"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1304"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "VERSA_COMPUTER_AFTER_IGNITION", "path": "Engine", "fmt": {          "len": 1, "max": 1, "unit": "offon" }, "name": "Computer + after ignition"},
     {"id": "VERSA_HEATER_FAN_SWITCH",       "path": "Engine", "fmt": {"bix": 3, "len": 1, "max": 1, "unit": "offon" }, "name": "Heater fan switch"}
@@ -281,11 +281,11 @@
     {"id": "VERSA_AC_COMP",        "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "Air conditioning compressor"},
     {"id": "VERSA_IDLE_CTRL_MODE", "path": "Engine", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "scalar" }, "name": "Idle control mode"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "130A"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "130A"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_7E0_130A_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read 130A, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "130C"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "130C"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "VERSA_7E0_130C_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read 130C, raw"}
   ]},
@@ -294,7 +294,7 @@
     {"id": "VERSA_BRAKE_SWITCH_NUMBER_2", "path": "Control", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon" }, "name": "BRAKE SWITCH, number 2"},
     {"id": "VERSA_BRAKE_SWITCH_NUMBER_1", "path": "Control", "fmt": {"bix": 3, "len": 1, "max": 1, "unit": "offon" }, "name": "BRAKE SWITCH, number 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "130E"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "130E"}, "freq": 5, "dbgfilter": { "to": 2011, "from": 2013 },
   "signals": [
     {"id": "VERSA_7E0_130E_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read 130E, raw"}
   ]},

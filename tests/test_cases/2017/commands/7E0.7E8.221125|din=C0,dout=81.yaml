@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221125|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_LTFT_B1_1125: 1
+  response: '7E80462112565'
+- expected_values:
+    VERSA_LTFT_B1_1125: 2
+  response: '7E80462112566'

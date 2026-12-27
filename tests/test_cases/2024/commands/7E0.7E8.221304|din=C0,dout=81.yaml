@@ -1,0 +1,6 @@
+command_id: 7E0.7E8.221304|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_COMPUTER_AFTER_IGNITION: 1
+    VERSA_HEATER_FAN_SWITCH: 0
+  response: '7E8056213048090'

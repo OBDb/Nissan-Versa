@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221203|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_MIL_DIST: 0
+  response: '7E8056212030000'
+- expected_values:
+    VERSA_MIL_DIST: 585
+  response: '7E8056212030249'
+- expected_values:
+    VERSA_MIL_DIST: 5173
+  response: '7E8056212031435'

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22114E|din=C0
+test_cases:
+- expected_values:
+    VERSA_AF_ALPHA_B1: 25.09804
+  response: 7E80462114E40
+- expected_values:
+    VERSA_AF_ALPHA_B1: 26.66667
+  response: 7E80462114E44

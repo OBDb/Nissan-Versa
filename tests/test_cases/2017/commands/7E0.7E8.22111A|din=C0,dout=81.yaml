@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22111A|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_DOWNSTREAM_OXYGEN_SNS_V: 0.28
+  response: 7E80462111A1C
