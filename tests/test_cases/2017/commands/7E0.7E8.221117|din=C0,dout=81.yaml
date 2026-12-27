@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221117|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_LOAD_1117: 0
+  response: '7E80462111700'
+- expected_values:
+    VERSA_LOAD_1117: 100
+  response: 7E804621117FF

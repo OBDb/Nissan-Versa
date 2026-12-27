@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221106|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_IAT_1106: 24
+  response: 7E8046211064A
+- expected_values:
+    VERSA_IAT_1106: 41
+  response: 7E8046211065B

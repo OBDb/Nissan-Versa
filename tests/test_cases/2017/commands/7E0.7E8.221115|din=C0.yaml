@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221115|din=C0
+test_cases:
+- expected_values:
+    VERSA_EVAP_P_SNS_V: 4.12
+  response: 7E804621115CE
+- expected_values:
+    VERSA_EVAP_P_SNS_V: 4.14
+  response: 7E804621115CF

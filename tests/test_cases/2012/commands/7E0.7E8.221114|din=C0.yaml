@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221114|din=C0
+test_cases:
+- expected_values:
+    VERSA_FLI_1114: 19.60784
+  response: '7E80462111432'
+- expected_values:
+    VERSA_FLI_1114: 25.4902
+  response: '7E80462111441'

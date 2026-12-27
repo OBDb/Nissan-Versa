@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22120D|din=C0,dout=81
+test_cases:
+- expected_values:
+    VERSA_PEDAL_POTENTIOMETER_TRACK_1_V: 0.775
+  response: 7E80562120D009B
+- expected_values:
+    VERSA_PEDAL_POTENTIOMETER_TRACK_1_V: 0.78
+  response: 7E80562120D009C
